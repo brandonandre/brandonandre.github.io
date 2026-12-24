@@ -16,6 +16,7 @@ h1 em{font-style:normal;font-weight:300}
 .lede{font-size:20px;color:var(--muted);max-width:34em;margin:0}
 h2{font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:48px 0 16px}
 .card{display:flex;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.card+.card{margin-top:16px}
 .card .icon{flex:none;width:72px;height:72px;border-radius:18px}
 .card h3{margin:0 0 4px;font-size:22px;font-weight:600}
 .card p{margin:0 0 10px;color:var(--muted)}
